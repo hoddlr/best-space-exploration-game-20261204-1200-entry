@@ -1,0 +1,144 @@
+{
+  "game": "ARUNIKA",
+  "ran_at": "2026-12-04T12:27:39.135Z",
+  "checks": [
+    {
+      "name": "loads to title screen",
+      "pass": true,
+      "detail": "mode=title"
+    },
+    {
+      "name": "map scale: 14 worlds, 68 sites",
+      "pass": true,
+      "detail": "14 worlds, 68 sites"
+    },
+    {
+      "name": "Enter launches to flight",
+      "pass": true,
+      "detail": "mode=flight"
+    },
+    {
+      "name": "thrust moves the ship and burns fuel",
+      "pass": true,
+      "detail": "moved to (0, -6), fuel 97"
+    },
+    {
+      "name": "boost burns fuel faster",
+      "pass": true,
+      "detail": "fuel 94"
+    },
+    {
+      "name": "hold E scans a world: surveyed, data banked, log grew",
+      "pass": true,
+      "detail": "surveyed=1, data=14, log=4"
+    },
+    {
+      "name": "L lands the rover on a landable world",
+      "pass": true,
+      "detail": "mode=surface"
+    },
+    {
+      "name": "rover drives on the surface",
+      "pass": true,
+      "detail": "rover x 200 -> 336"
+    },
+    {
+      "name": "rover collects a sample for +10 DATA",
+      "pass": true,
+      "detail": "data 14 -> 24"
+    },
+    {
+      "name": "hold E mines ore from a vein",
+      "pass": true,
+      "detail": "ore 0 -> 3"
+    },
+    {
+      "name": "L at the lander lifts off back to flight",
+      "pass": true,
+      "detail": "mode=flight, landings=1"
+    },
+    {
+      "name": "F refines 5 ORE into +25 FUEL",
+      "pass": true,
+      "detail": "fuel=65, ore=5"
+    },
+    {
+      "name": "U opens the upgrade shop",
+      "pass": true,
+      "detail": "showUpgrades=true"
+    },
+    {
+      "name": "buying the fuel tank costs 20 ORE and raises max fuel",
+      "pass": true,
+      "detail": "maxFuel=150, ore=5"
+    },
+    {
+      "name": "U closes the shop",
+      "pass": true,
+      "detail": "showUpgrades=false"
+    },
+    {
+      "name": "key 2 jumps to the Senja system",
+      "pass": true,
+      "detail": "systemIndex=1"
+    },
+    {
+      "name": "P pauses",
+      "pass": true,
+      "detail": "paused=true"
+    },
+    {
+      "name": "P resumes",
+      "pass": true,
+      "detail": "paused=false"
+    },
+    {
+      "name": "M mutes",
+      "pass": true,
+      "detail": "muted=true"
+    },
+    {
+      "name": "hull 0 ends the game (destroyed)",
+      "pass": true,
+      "detail": "mode=results, reason=destroyed"
+    },
+    {
+      "name": "R restarts from results",
+      "pass": true,
+      "detail": "mode=flight, data=0"
+    },
+    {
+      "name": "500 DATA ends the game (quota met, won)",
+      "pass": true,
+      "detail": "mode=results, won=true"
+    },
+    {
+      "name": "out of fuel and ore, drifting, ends stranded",
+      "pass": true,
+      "detail": "mode=results, reason=stranded"
+    },
+    {
+      "name": "SOL 30 ends the game (timeout)",
+      "pass": true,
+      "detail": "mode=results, reason=timeout"
+    },
+    {
+      "name": "no network requests outside localhost (offline-safe)",
+      "pass": true,
+      "detail": "12 requests, 0 external"
+    },
+    {
+      "name": "no page errors or failed requests",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "index.html under 1 MiB",
+      "pass": true,
+      "detail": "1354 bytes"
+    }
+  ],
+  "summary": "27/27 passed",
+  "requests_total": 12,
+  "page_errors": []
+}
