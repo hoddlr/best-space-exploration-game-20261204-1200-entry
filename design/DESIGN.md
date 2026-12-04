@@ -61,5 +61,7 @@ Each source file has one clear job, named for what it does:
 
 ## Screenshots
 Four renders of the game's own code, staged by `?shot=1..4`:
-1-title, 2-flight (thrust + scan ring near a rich world), 3-surface (rover,
-samples, ore vein), 4-results (quota met, full survey log).
+1-flight (thrust + scan ring near a rich world), 2-title, 3-surface (rover,
+samples, ore vein), 4-results (quota met, full survey log). The flight scene
+is the cover: it shows the ship, a planet, the scan ring, the full resource
+HUD, the survey log and the minimap at once.

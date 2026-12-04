@@ -20,20 +20,25 @@ jelas (`game/src/`). `design/DESIGN.md` memuat 3 pola bernama yang terlihat di
 hasil (layered parallax starfield, chunky vector ship/planet, frosted HUD panels).
 
 ## Dossier
-- `dossier.json` sha256: `22e904ef7366a2463bbd6980bbdc4b394a5b14e19937518f6878073204509e93`
+- `dossier.json` sha256: `3252e52b0d85c7e216648889bf699a17af8ac0d3c579f0f44faeb3ada98905d1`
 - Ukuran dossier: 467.763 byte (< 1,5 MiB). `game/` total 73.970 byte, `index.html` 1.354 byte (< 1 MiB).
-- **Dua run main.ts byte-identik:** `diff -r /tmp/arunika-out1 /tmp/arunika-out2` —
-  IDENTICAL, dossier.json kedua run sha256 sama persis.
+- **Dua run main.ts byte-identik (setelah tukar cover):** `diff -r /tmp/arunika-out1 /tmp/arunika-out2` —
+  IDENTICAL, dossier.json kedua run sha256 `3252e52b0d85c7e216648889bf699a17af8ac0d3c579f0f44faeb3ada98905d1`.
 - Vendor `vendor/makefun-game.ts` = salinan kit apa adanya (sha256
   `dc67187521b24025ff952f8c231485a6eb92d6d71d29edd2a08154ffb4376129`, cocok kit).
 
-## Screenshot (4, cover = 1-title.jpg)
+## Screenshot (4, cover = 1-flight.jpg)
 | File | Ukuran | Isi |
 |---|---|---|
-| `screenshots/1-title.jpg` | 70.968 byte | Layar judul + skala + aturan misi |
-| `screenshots/2-flight.jpg` | 71.697 byte | Terbang + thrust + cincin scan 55% di Kirana |
+| `screenshots/1-flight.jpg` | 71.697 byte | Terbang + thrust + cincin scan 55% di Kirana |
+| `screenshots/2-title.jpg` | 70.968 byte | Layar judul + skala + aturan misi |
 | `screenshots/3-surface.jpg` | 62.180 byte | Rover di permukaan Rembulan + sampel + ore vein |
 | `screenshots/4-results.jpg` | 87.820 byte | Hasil: kuota 512/500 tercapai + log penuh |
+
+Cover ditukar 5 Des 2026 (Fase 7): adegan terbang menjadi cover karena
+menampilkan kapal, planet, cincin scan, HUD resource lengkap, log, dan minimap
+sekaligus — persis yang dinilai kriteria juri nomor satu. Hanya nama file yang
+ditukar; isi gambar render nyata tidak berubah.
 
 Semua 1280×720, di bawah 256 KiB, render nyata dari kode game (`?shot=1..4`),
 diverifikasi dengan melihat langsung tiap gambar. Perbaikan visual yang sudah
